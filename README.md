@@ -40,6 +40,21 @@ SoundHop for Windows sends the sound of each program (Spotify, VLC, games) to th
 
 Close similar programs such as AudioBind first.
 
+### Louder: version up to 600%
+
+The files above boost up to 200%, which is enough for most people. For very quiet speakers there are versions up to 600%:
+- [SoundHop-2.9-600.zip](https://github.com/Muminoslaw/soundhop-download/releases/download/v2.9/SoundHop-2.9-600.zip): extension
+- [SoundHop-Windows-1.6.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6/SoundHop-Windows-1.6.0-600.exe): Windows program with this extension
+
+**Careful:** high boost can distort the sound and damage small speakers and your hearing. Start low and raise it slowly, especially with headphones.
+
+**Extension:** Install only one of the two. To switch, replace the files in the same `SoundHop` folder, reload SoundHop on the extensions page, then reload open sites (F5).
+
+**Windows program:** The program itself doesn't boost, only the browser extension does.
+- **From 200% to 600%:** run the 600% file, click **Update**, then restart the browser. Your settings stay.
+- **From 600% to 200%:** uninstall the program first (Settings > Apps > Installed apps), install the 200% file, then restart the browser. Uninstalling deletes your speaker choices and screen names.
+- This only changes an extension that SoundHop for Windows prepared. If you installed it from the ZIP yourself, replace its files yourself.
+
 [Privacy policy](https://muminoslaw.github.io/soundhop-privacy/privacy-policy.html) · Support: get.soundhop@gmail.com
 
 ## Polski
@@ -80,6 +95,21 @@ SoundHop dla Windowsa puszcza dźwięk każdego programu (Spotify, VLC, gry) z g
 
 Najpierw zamknij podobne programy, np. AudioBind.
 
+### Głośniej: wersja do 600%
+
+Pliki powyżej podgłaśniają do 200%, co większości osób wystarcza. Do bardzo cichych głośników są wersje do 600%:
+- [SoundHop-2.9-600.zip](https://github.com/Muminoslaw/soundhop-download/releases/download/v2.9/SoundHop-2.9-600.zip): wtyczka
+- [SoundHop-Windows-1.6.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6/SoundHop-Windows-1.6.0-600.exe): program Windows z tą wtyczką
+
+**Uwaga:** wysokie podbicie może zniekształcać dźwięk oraz uszkodzić małe głośniki i słuch. Zacznij od małych wartości i zwiększaj powoli, zwłaszcza w słuchawkach.
+
+**Wtyczka:** Zainstaluj tylko jedną z nich. Żeby zmienić wersję, podmień pliki w tym samym folderze `SoundHop`, odśwież SoundHop na stronie rozszerzeń, a potem otwarte strony (F5).
+
+**Program Windows:** Sam program nie podgłaśnia, robi to tylko wtyczka w przeglądarce.
+- **Z 200% na 600%:** uruchom plik do 600%, kliknij **Zaktualizuj**, a potem uruchom przeglądarkę ponownie. Ustawienia zostają.
+- **Z 600% na 200%:** najpierw odinstaluj program (Ustawienia > Aplikacje > Zainstalowane aplikacje), zainstaluj plik do 200% i uruchom przeglądarkę ponownie. Odinstalowanie kasuje wybór głośników i nazwy ekranów.
+- Zmienia się tylko wtyczka przygotowana przez program. Jeśli masz wtyczkę z pliku ZIP, podmień jej pliki samodzielnie.
+
 [Polityka prywatności](https://muminoslaw.github.io/soundhop-privacy/privacy-policy.html) · Pomoc: get.soundhop@gmail.com
 
 ## Deutsch
@@ -119,6 +149,21 @@ SoundHop für Windows spielt den Ton jedes Programms (Spotify, VLC, Spiele) übe
 **Update:** Starte die neue Datei und klicke auf **Aktualisieren**. **Deinstallieren:** Einstellungen > Apps > Installierte Apps. Falls du die Browser-Erweiterung hinzugefügt hast, entferne sie auch im Browser.
 
 Beende vorher ähnliche Programme wie AudioBind.
+
+### Lauter: Version bis 600 %
+
+Die Dateien oben verstärken bis 200 %, das reicht den meisten. Für sehr leise Lautsprecher gibt es Versionen bis 600 %:
+- [SoundHop-2.9-600.zip](https://github.com/Muminoslaw/soundhop-download/releases/download/v2.9/SoundHop-2.9-600.zip): Erweiterung
+- [SoundHop-Windows-1.6.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6/SoundHop-Windows-1.6.0-600.exe): Windows-Programm mit dieser Erweiterung
+
+**Vorsicht:** Eine hohe Verstärkung kann den Ton verzerren und kleine Lautsprecher sowie dein Gehör schädigen. Beginne niedrig und erhöhe langsam, besonders mit Kopfhörern.
+
+**Erweiterung:** Installiere nur eine davon. Zum Wechseln ersetze die Dateien im selben Ordner `SoundHop`, lade SoundHop auf der Erweiterungsseite neu und danach offene Seiten (F5).
+
+**Windows-Programm:** Das Programm selbst verstärkt nicht, das macht nur die Browser-Erweiterung.
+- **Von 200 % auf 600 %:** Starte die 600-%-Datei, klicke auf **Aktualisieren** und starte dann den Browser neu. Deine Einstellungen bleiben.
+- **Von 600 % auf 200 %:** Deinstalliere zuerst das Programm (Einstellungen > Apps > Installierte Apps), installiere die 200-%-Datei und starte den Browser neu. Beim Deinstallieren gehen Lautsprecherauswahl und Bildschirmnamen verloren.
+- Das ändert nur die Erweiterung, die das Programm vorbereitet hat. Hast du sie selbst aus der ZIP-Datei installiert, ersetze ihre Dateien selbst.
 
 [Datenschutz](https://muminoslaw.github.io/soundhop-privacy/privacy-policy.html) · Hilfe: get.soundhop@gmail.com
 
