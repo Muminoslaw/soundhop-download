@@ -6,6 +6,8 @@
 
 Two videos, two screens, each playing its own sound. SoundHop plays each video through the speakers of the screen its window is on.
 
+▶ **[Watch the video](https://github.com/Muminoslaw/soundhop-download/releases/download/videos-v1/soundhop-en.mp4)** (MP4 download)
+
 **You need:** Windows, Edge or Chrome, and at least two audio outputs. You don't need a microphone, only its permission, because the browser won't list your speakers without it. SoundHop never records.
 
 **Install**
@@ -26,6 +28,8 @@ Keep the folder and leave Developer mode on. Some protected players can't be swi
 ### SoundHop for Windows (all programs)
 
 SoundHop for Windows sends the sound of each program (Spotify, VLC, games) to the speakers of the screen its window is on. It can also help you add the browser extension.
+
+▶ **[Watch the video](https://github.com/Muminoslaw/soundhop-download/releases/download/videos-v1/soundhop-windows-en.mp4)** (MP4 download)
 
 **You need:** Windows 11 (64-bit) and at least two audio outputs. Windows 10 is untested.
 
@@ -61,6 +65,8 @@ The files above boost up to 200%, which is enough for most people. For very quie
 
 Dwa filmy, dwa ekrany, każdy gra ze swojego. SoundHop puszcza każdy film z głośników ekranu, na którym jest jego okno.
 
+▶ **[Obejrzyj film](https://github.com/Muminoslaw/soundhop-download/releases/download/videos-v1/soundhop-pl.mp4)** (plik MP4 do pobrania)
+
 **Potrzebujesz:** Windowsa, Edge lub Chrome i co najmniej dwóch wyjść dźwięku. Mikrofon nie jest potrzebny, wystarczy zgoda na niego, bo bez niej przeglądarka nie poda listy głośników. SoundHop niczego nie nagrywa.
 
 **Instalacja**
@@ -81,6 +87,8 @@ Nie usuwaj folderu i nie wyłączaj tego trybu. Niektórych chronionych odtwarza
 ### SoundHop dla Windowsa (wszystkie programy)
 
 SoundHop dla Windowsa puszcza dźwięk każdego programu (Spotify, VLC, gry) z głośników ekranu, na którym jest jego okno. Pomaga też dodać wtyczkę do przeglądarki.
+
+▶ **[Obejrzyj film](https://github.com/Muminoslaw/soundhop-download/releases/download/videos-v1/soundhop-windows-pl.mp4)** (plik MP4 do pobrania)
 
 **Potrzebujesz:** Windowsa 11 (64-bit) i co najmniej dwóch wyjść dźwięku. Na Windowsie 10 program nie był sprawdzany.
 
@@ -116,6 +124,8 @@ Pliki powyżej podgłaśniają do 200%, co większości osób wystarcza. Do bard
 
 Zwei Videos, zwei Bildschirme, jeder mit eigenem Ton. SoundHop spielt jedes Video über die Lautsprecher des Bildschirms ab, auf dem sein Fenster ist.
 
+▶ **[Video ansehen](https://github.com/Muminoslaw/soundhop-download/releases/download/videos-v1/soundhop-de.mp4)** (MP4-Download)
+
 **Du brauchst:** Windows, Edge oder Chrome und mindestens zwei Audioausgänge. Du brauchst kein Mikrofon, nur die Berechtigung dafür, weil der Browser sonst keine Lautsprecher anzeigt. SoundHop nimmt nichts auf.
 
 **Installation**
@@ -136,6 +146,8 @@ Lösche den Ordner nicht und lass den Entwicklermodus an. Manche geschützten Pl
 ### SoundHop für Windows (alle Programme)
 
 SoundHop für Windows spielt den Ton jedes Programms (Spotify, VLC, Spiele) über die Lautsprecher des Bildschirms ab, auf dem sein Fenster ist. Es hilft dir auch, die Browser-Erweiterung hinzuzufügen.
+
+▶ **[Video ansehen](https://github.com/Muminoslaw/soundhop-download/releases/download/videos-v1/soundhop-windows-de.mp4)** (MP4-Download)
 
 **Du brauchst:** Windows 11 (64-Bit) und mindestens zwei Audioausgänge. Unter Windows 10 wurde das Programm nicht getestet.
 
