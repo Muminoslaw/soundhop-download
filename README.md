@@ -34,13 +34,19 @@ SoundHop for Windows sends the sound of each program (Spotify, VLC, games) to th
 **You need:** Windows 11 (64-bit) and at least two audio outputs. Windows 10 is untested.
 
 **Install**
-1. Download [SoundHop-Windows-1.6.1.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6.1/SoundHop-Windows-1.6.1.exe).
+1. Download [SoundHop-Windows-1.7.0.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.7.0/SoundHop-Windows-1.7.0.exe).
 2. Open the file. The program isn't signed, so Windows may warn you about an unknown app: click **More info**, then **Run anyway**.
 3. Choose your language and click **Install**. You don't need administrator rights, and you can delete the downloaded file afterwards.
 4. Choose speakers for each screen, check them with **Test**, and click **Save selection**.
 5. Optional: if SoundHop offers to add the browser extension, click **Yes** and follow the three steps. Skip this if you already have the extension.
 
-**Update:** run the new file and click **Update**. **Uninstall:** Settings > Apps > Installed apps. If you added the browser extension, remove it in the browser too.
+**Update:** SoundHop finds new versions itself and asks before installing. It looks after you sign in, once a day, and when you click **Check for updates**. Turn on **Start with Windows** so it can look on its own. Your settings stay.
+
+**From version 1.6.1 or older:** run the new file, click **Update**, then restart the browser once. After that, updates come by themselves.
+
+**Internet:** the program only connects to GitHub, to look for and download new versions. It sends no information about you or what you play.
+
+**Uninstall:** Settings > Apps > Installed apps. If you added the browser extension, remove it in the browser too.
 
 Close similar programs such as AudioBind first.
 
@@ -48,7 +54,7 @@ Close similar programs such as AudioBind first.
 
 The files above boost up to 200%, which is enough for most people. For very quiet speakers there are versions up to 600%:
 - [SoundHop-2.9.1-600.zip](https://github.com/Muminoslaw/soundhop-download/releases/download/v2.9.1/SoundHop-2.9.1-600.zip): extension
-- [SoundHop-Windows-1.6.1-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6.1/SoundHop-Windows-1.6.1-600.exe): Windows program with this extension
+- [SoundHop-Windows-1.7.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.7.0/SoundHop-Windows-1.7.0-600.exe): Windows program with this extension
 
 **Careful:** high boost can distort the sound and damage small speakers and your hearing. Start low and raise it slowly, especially with headphones.
 
@@ -93,13 +99,19 @@ SoundHop dla Windowsa puszcza dźwięk każdego programu (Spotify, VLC, gry) z g
 **Potrzebujesz:** Windowsa 11 (64-bit) i co najmniej dwóch wyjść dźwięku. Na Windowsie 10 program nie był sprawdzany.
 
 **Instalacja**
-1. Pobierz [SoundHop-Windows-1.6.1.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6.1/SoundHop-Windows-1.6.1.exe).
+1. Pobierz [SoundHop-Windows-1.7.0.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.7.0/SoundHop-Windows-1.7.0.exe).
 2. Otwórz plik. Program nie ma podpisu cyfrowego, więc Windows może ostrzec przed nieznaną aplikacją: kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
 3. Wybierz język i kliknij **Zainstaluj**. Uprawnienia administratora nie są potrzebne, a pobrany plik możesz potem usunąć.
 4. Wybierz głośnik dla każdego ekranu, sprawdź go przyciskiem **Test** i kliknij **Zapisz wybór**.
 5. Opcjonalnie: gdy SoundHop zaproponuje wtyczkę do przeglądarki, kliknij **Tak** i wykonaj trzy kroki. Pomiń to, jeśli masz już wtyczkę.
 
-**Aktualizacja:** uruchom nowy plik i kliknij **Zaktualizuj**. **Odinstalowanie:** Ustawienia > Aplikacje > Zainstalowane aplikacje. Wtyczkę, jeśli ją masz, usuń osobno w przeglądarce.
+**Aktualizacja:** SoundHop sam znajduje nowe wersje i pyta przed instalacją. Szuka po zalogowaniu, raz dziennie i po kliknięciu **Sprawdź aktualizacje**. Włącz **Uruchamiaj razem z Windowsem**, żeby mógł szukać sam. Ustawienia zostają.
+
+**Z wersji 1.6.1 lub starszej:** uruchom nowy plik, kliknij **Zaktualizuj** i raz uruchom ponownie przeglądarkę. Kolejne wersje program zaproponuje już sam.
+
+**Internet:** program łączy się tylko z GitHubem, żeby znaleźć i pobrać nową wersję. Nie wysyła informacji o Tobie ani o tym, co odtwarzasz.
+
+**Odinstalowanie:** Ustawienia > Aplikacje > Zainstalowane aplikacje. Wtyczkę, jeśli ją masz, usuń osobno w przeglądarce.
 
 Najpierw zamknij podobne programy, np. AudioBind.
 
@@ -107,7 +119,7 @@ Najpierw zamknij podobne programy, np. AudioBind.
 
 Pliki powyżej podgłaśniają do 200%, co większości osób wystarcza. Do bardzo cichych głośników są wersje do 600%:
 - [SoundHop-2.9.1-600.zip](https://github.com/Muminoslaw/soundhop-download/releases/download/v2.9.1/SoundHop-2.9.1-600.zip): wtyczka
-- [SoundHop-Windows-1.6.1-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6.1/SoundHop-Windows-1.6.1-600.exe): program Windows z tą wtyczką
+- [SoundHop-Windows-1.7.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.7.0/SoundHop-Windows-1.7.0-600.exe): program Windows z tą wtyczką
 
 **Uwaga:** wysokie podbicie może zniekształcać dźwięk oraz uszkodzić małe głośniki i słuch. Zacznij od małych wartości i zwiększaj powoli, zwłaszcza w słuchawkach.
 
@@ -152,13 +164,19 @@ SoundHop für Windows spielt den Ton jedes Programms (Spotify, VLC, Spiele) übe
 **Du brauchst:** Windows 11 (64-Bit) und mindestens zwei Audioausgänge. Unter Windows 10 wurde das Programm nicht getestet.
 
 **Installation**
-1. Lade [SoundHop-Windows-1.6.1.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6.1/SoundHop-Windows-1.6.1.exe) herunter.
+1. Lade [SoundHop-Windows-1.7.0.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.7.0/SoundHop-Windows-1.7.0.exe) herunter.
 2. Öffne die Datei. Das Programm ist nicht signiert, deshalb warnt Windows eventuell vor einer unbekannten App: Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
 3. Wähle deine Sprache und klicke auf **Installieren**. Administratorrechte sind nicht nötig, und die heruntergeladene Datei kannst du danach löschen.
 4. Wähle für jeden Bildschirm einen Lautsprecher, prüfe ihn mit **Testen** und klicke auf **Auswahl speichern**.
 5. Optional: Wenn SoundHop die Browser-Erweiterung anbietet, klicke auf **Ja** und folge den drei Schritten. Überspringe das, wenn du die Erweiterung schon hast.
 
-**Update:** Starte die neue Datei und klicke auf **Aktualisieren**. **Deinstallieren:** Einstellungen > Apps > Installierte Apps. Falls du die Browser-Erweiterung hinzugefügt hast, entferne sie auch im Browser.
+**Update:** SoundHop findet neue Versionen selbst und fragt vor der Installation. Es sucht nach dem Anmelden, einmal täglich und beim Klick auf **Nach Updates suchen**. Schalte **Mit Windows starten** ein, damit es selbst suchen kann. Deine Einstellungen bleiben.
+
+**Von Version 1.6.1 oder älter:** Starte die neue Datei, klicke auf **Aktualisieren** und starte den Browser einmal neu. Danach bietet das Programm neue Versionen selbst an.
+
+**Internet:** Das Programm verbindet sich nur mit GitHub, um neue Versionen zu finden und herunterzuladen. Es sendet nichts über dich oder das, was du abspielst.
+
+**Deinstallieren:** Einstellungen > Apps > Installierte Apps. Falls du die Browser-Erweiterung hinzugefügt hast, entferne sie auch im Browser.
 
 Beende vorher ähnliche Programme wie AudioBind.
 
@@ -166,7 +184,7 @@ Beende vorher ähnliche Programme wie AudioBind.
 
 Die Dateien oben verstärken bis 200 %, das reicht den meisten. Für sehr leise Lautsprecher gibt es Versionen bis 600 %:
 - [SoundHop-2.9.1-600.zip](https://github.com/Muminoslaw/soundhop-download/releases/download/v2.9.1/SoundHop-2.9.1-600.zip): Erweiterung
-- [SoundHop-Windows-1.6.1-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.6.1/SoundHop-Windows-1.6.1-600.exe): Windows-Programm mit dieser Erweiterung
+- [SoundHop-Windows-1.7.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.7.0/SoundHop-Windows-1.7.0-600.exe): Windows-Programm mit dieser Erweiterung
 
 **Vorsicht:** Eine hohe Verstärkung kann den Ton verzerren und kleine Lautsprecher sowie dein Gehör schädigen. Beginne niedrig und erhöhe langsam, besonders mit Kopfhörern.
 
