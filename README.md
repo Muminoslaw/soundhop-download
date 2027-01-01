@@ -60,7 +60,7 @@ Close similar programs such as AudioBind first.
 
 **Two files:** the program itself doesn't boost, only the browser extension does. The file above adds an extension up to 200% in browsers other than Edge. For up to 600%, use [SoundHop-Windows-1.8.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0-600.exe). You can run it over the 200% version. To go back, uninstall first, which deletes your speaker choices and screen names.
 
-[Privacy policy](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Support: get.soundhop@gmail.com
+[Privacy policy](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Support: muminoslaw.apps@gmail.com
 
 ## Polski
 
@@ -118,7 +118,7 @@ Najpierw zamknij podobne programy, np. AudioBind.
 
 **Dwa pliki:** sam program nie podgłaśnia, robi to tylko wtyczka w przeglądarce. Plik powyżej dodaje wtyczkę do 200% w przeglądarkach innych niż Edge. Do 600% jest [SoundHop-Windows-1.8.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0-600.exe). Możesz go uruchomić na wersji do 200%. Żeby wrócić, najpierw odinstaluj program, co kasuje wybór głośników i nazwy ekranów.
 
-[Polityka prywatności](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Pomoc: get.soundhop@gmail.com
+[Polityka prywatności](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Pomoc: muminoslaw.apps@gmail.com
 
 ## Deutsch
 
@@ -176,12 +176,12 @@ Beende vorher ähnliche Programme wie AudioBind.
 
 **Zwei Dateien:** Das Programm selbst verstärkt nicht, das macht nur die Browser-Erweiterung. Die Datei oben fügt in anderen Browsern als Edge eine Erweiterung bis 200 % hinzu. Bis 600 % gibt es [SoundHop-Windows-1.8.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0-600.exe). Du kannst sie über die 200-%-Version starten. Für den Weg zurück deinstalliere zuerst das Programm, dabei gehen Lautsprecherauswahl und Bildschirmnamen verloren.
 
-[Datenschutz](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Hilfe: get.soundhop@gmail.com
+[Datenschutz](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Hilfe: muminoslaw.apps@gmail.com
 
 ---
 
-☕ **EN:** MultiHop Audio is free. If you like it, you can [buy me a coffee](https://paypal.me/pkubin).
+☕ **EN:** MultiHop Audio is free. If you like it, you can [buy me a coffee](https://paypal.me/muminoslaw).
 
-**PL:** MultiHop Audio jest darmowy. Jeśli Ci się podoba, możesz [postawić mi kawę](https://paypal.me/pkubin).
+**PL:** MultiHop Audio jest darmowy. Jeśli Ci się podoba, możesz [postawić mi kawę](https://paypal.me/muminoslaw).
 
-**DE:** MultiHop Audio ist kostenlos. Wenn es dir gefällt, kannst du mir [einen Kaffee ausgeben](https://paypal.me/pkubin).
+**DE:** MultiHop Audio ist kostenlos. Wenn es dir gefällt, kannst du mir [einen Kaffee ausgeben](https://paypal.me/muminoslaw).
