@@ -42,7 +42,7 @@ MultiHop Audio for Windows sends the sound of each program (Spotify, VLC, games)
 **You need:** Windows 11 (64-bit) and at least two audio outputs. Windows 10 is untested.
 
 **Install**
-1. Download [SoundHop-Windows-1.8.0.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0.exe).
+1. Download [SoundHop-Windows-1.8.1.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.1/SoundHop-Windows-1.8.1.exe).
 2. Open the file. The program isn't signed, so Windows may warn you about an unknown app: click **More info**, then **Run anyway**.
 3. Choose your language and click **Install**. You don't need administrator rights, and you can delete the downloaded file afterwards.
 4. Choose speakers for each screen, check them with **Test**, and click **Save selection**.
@@ -58,7 +58,7 @@ MultiHop Audio for Windows sends the sound of each program (Spotify, VLC, games)
 
 Close similar programs such as AudioBind first.
 
-**Two files:** the program itself doesn't boost, only the browser extension does. The file above adds an extension up to 200% in browsers other than Edge. For up to 600%, use [SoundHop-Windows-1.8.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0-600.exe). You can run it over the 200% version. To go back, uninstall first, which deletes your speaker choices and screen names.
+**Two files:** the program itself doesn't boost, only the browser extension does. The file above adds an extension up to 200% in browsers other than Edge. For up to 600%, use [SoundHop-Windows-1.8.1-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.1/SoundHop-Windows-1.8.1-600.exe). You can run it over the 200% version. To go back, uninstall first, which deletes your speaker choices and screen names.
 
 [Privacy policy](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Support: muminoslaw.apps@gmail.com
 
@@ -100,7 +100,7 @@ MultiHop Audio dla Windowsa puszcza dźwięk każdego programu (Spotify, VLC, gr
 **Potrzebujesz:** Windowsa 11 (64-bit) i co najmniej dwóch wyjść dźwięku. Na Windowsie 10 program nie był sprawdzany.
 
 **Instalacja**
-1. Pobierz [SoundHop-Windows-1.8.0.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0.exe).
+1. Pobierz [SoundHop-Windows-1.8.1.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.1/SoundHop-Windows-1.8.1.exe).
 2. Otwórz plik. Program nie ma podpisu cyfrowego, więc Windows może ostrzec przed nieznaną aplikacją: kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
 3. Wybierz język i kliknij **Zainstaluj**. Uprawnienia administratora nie są potrzebne, a pobrany plik możesz potem usunąć.
 4. Wybierz głośnik dla każdego ekranu, sprawdź go przyciskiem **Test** i kliknij **Zapisz wybór**.
@@ -116,7 +116,7 @@ MultiHop Audio dla Windowsa puszcza dźwięk każdego programu (Spotify, VLC, gr
 
 Najpierw zamknij podobne programy, np. AudioBind.
 
-**Dwa pliki:** sam program nie podgłaśnia, robi to tylko wtyczka w przeglądarce. Plik powyżej dodaje wtyczkę do 200% w przeglądarkach innych niż Edge. Do 600% jest [SoundHop-Windows-1.8.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0-600.exe). Możesz go uruchomić na wersji do 200%. Żeby wrócić, najpierw odinstaluj program, co kasuje wybór głośników i nazwy ekranów.
+**Dwa pliki:** sam program nie podgłaśnia, robi to tylko wtyczka w przeglądarce. Plik powyżej dodaje wtyczkę do 200% w przeglądarkach innych niż Edge. Do 600% jest [SoundHop-Windows-1.8.1-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.1/SoundHop-Windows-1.8.1-600.exe). Możesz go uruchomić na wersji do 200%. Żeby wrócić, najpierw odinstaluj program, co kasuje wybór głośników i nazwy ekranów.
 
 [Polityka prywatności](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Pomoc: muminoslaw.apps@gmail.com
 
@@ -158,7 +158,7 @@ MultiHop Audio für Windows spielt den Ton jedes Programms (Spotify, VLC, Spiele
 **Du brauchst:** Windows 11 (64-Bit) und mindestens zwei Audioausgänge. Unter Windows 10 wurde das Programm nicht getestet.
 
 **Installation**
-1. Lade [SoundHop-Windows-1.8.0.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0.exe) herunter.
+1. Lade [SoundHop-Windows-1.8.1.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.1/SoundHop-Windows-1.8.1.exe) herunter.
 2. Öffne die Datei. Das Programm ist nicht signiert, deshalb warnt Windows eventuell vor einer unbekannten App: Klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
 3. Wähle deine Sprache und klicke auf **Installieren**. Administratorrechte sind nicht nötig, und die heruntergeladene Datei kannst du danach löschen.
 4. Wähle für jeden Bildschirm einen Lautsprecher, prüfe ihn mit **Testen** und klicke auf **Auswahl speichern**.
@@ -174,7 +174,7 @@ MultiHop Audio für Windows spielt den Ton jedes Programms (Spotify, VLC, Spiele
 
 Beende vorher ähnliche Programme wie AudioBind.
 
-**Zwei Dateien:** Das Programm selbst verstärkt nicht, das macht nur die Browser-Erweiterung. Die Datei oben fügt in anderen Browsern als Edge eine Erweiterung bis 200 % hinzu. Bis 600 % gibt es [SoundHop-Windows-1.8.0-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.0/SoundHop-Windows-1.8.0-600.exe). Du kannst sie über die 200-%-Version starten. Für den Weg zurück deinstalliere zuerst das Programm, dabei gehen Lautsprecherauswahl und Bildschirmnamen verloren.
+**Zwei Dateien:** Das Programm selbst verstärkt nicht, das macht nur die Browser-Erweiterung. Die Datei oben fügt in anderen Browsern als Edge eine Erweiterung bis 200 % hinzu. Bis 600 % gibt es [SoundHop-Windows-1.8.1-600.exe](https://github.com/Muminoslaw/soundhop-download/releases/download/windows-v1.8.1/SoundHop-Windows-1.8.1-600.exe). Du kannst sie über die 200-%-Version starten. Für den Weg zurück deinstalliere zuerst das Programm, dabei gehen Lautsprecherauswahl und Bildschirmnamen verloren.
 
 [Datenschutz](https://muminoslaw.github.io/multihop-audio-privacy/privacy-policy.html) · Hilfe: muminoslaw.apps@gmail.com
 
